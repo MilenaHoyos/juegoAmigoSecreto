@@ -43,6 +43,3 @@ Una vez que se pulsa el botón **Sortear amigo**, se elige aleatoriamente un nom
 5.  ¡Disfruta el juego con tus amigos!  
 
 ---
-
-## 📂 Estructura del proyecto
-
