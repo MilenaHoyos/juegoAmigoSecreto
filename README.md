@@ -9,19 +9,19 @@ El usuario puede agregar amigos a una lista y, finalmente, sortear de manera ale
 
 ### Pantalla principal del juego
 Aquí se muestra la interfaz inicial donde los usuarios pueden escribir los nombres de los participantes:  
-![Juego Amigo](assets/JuegoAmigo.png)
+![Juego Amigo](assets/AmigoSecreto.png)
 
 ---
 
 ### 👥 Lista con participantes
 En esta vista se puede observar cómo se van agregando los nombres de los amigos a medida que el usuario los escribe:  
-![Juego Amigo 1](assets/JuegoAmigo2.png)
+![Juego Amigo 1](assets/AmigoSecreto1.png)
 
 ---
 
 ### Sorteo del amigo secreto
 Una vez que se pulsa el botón **Sortear amigo**, se elige aleatoriamente un nombre de la lista y se muestra el resultado en pantalla:  
-![Juego Amigo 2](assets/JuegoAmigo2.png)
+![Juego Amigo 2](assets/AmigoSecreto2.png)
 
 ---
 
